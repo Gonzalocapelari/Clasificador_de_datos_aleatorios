@@ -7,20 +7,20 @@ ciudad:string;
 estado:string;
 pais:string;
 
-clasificacion:number;
+clasificacion:string;
 correo:string;
-constructor(primero: string, segundo: string, genero: string, ciudad: string, estado: string, pais: string, correo: string  ) {
-        this.primero = primero;
-        this.segundo = segundo;
-        this.genero = genero;
-        this.ciudad = ciudad;
-        this.estado = estado;
-        this.pais = pais;
-        this.correo = correo;
-        this.clasificacion = 0; //por defecto es gris
+constructor(arreglo:string[]) {
+        this.primero = arreglo[0];
+        this.segundo = arreglo[1];
+        this.genero = arreglo[2];
+        this.ciudad = arreglo[3];
+        this.estado = arreglo[4];
+        this.pais = arreglo[5];
+        this.correo = arreglo[6];
+        this.clasificacion = '0'; //por defecto es gris
     }
 
-setClasif(n:number){
+setClasif(n:string){
     this.clasificacion=n;
 }
 getClasif(){

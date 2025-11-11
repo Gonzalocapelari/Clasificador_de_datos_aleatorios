@@ -10,12 +10,12 @@ export class clasificador{
 
 clasificar(tarjeta:tarjeta){
 if(tarjeta.getPais() == "United States"){
-tarjeta.setClasif(2) //"High Priority Lead"
+tarjeta.setClasif('2') //"High Priority Lead"
 return tarjeta;
 }else if(tarjeta.getPais() != "United States" && this.validarDominio(tarjeta.getCorreo())){
-tarjeta.setClasif(1)
+tarjeta.setClasif('1')
 }else{
-    tarjeta.setClasif(0)
+    tarjeta.setClasif('0')
 }}
 
 validarDominio(correo:string){
